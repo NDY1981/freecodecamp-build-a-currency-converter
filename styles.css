@@ -1,0 +1,17 @@
+#currencyConverter {
+  width: max-content;
+  margin: 0 auto;
+  text-align: center;
+}
+
+label,
+input,
+select {
+  display: block;
+}
+
+label {
+  text-align: left;
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
